@@ -37,21 +37,7 @@ const CTASection: React.FC = () => {
           </Button>
         </div>
 
-        {/* Trust Badges */}
-        <div className="pt-12 border-t border-white/20">
-          <p className="text-sm text-gray-300 mb-6">Vertrouwd door toonaangevende zorgorganisaties</p>
-          <div className="flex flex-wrap justify-center items-center gap-8 opacity-60">
-            <div className="bg-white/10 px-6 py-3 rounded-lg backdrop-blur-sm">
-              <span className="font-semibold text-white">HKZ Gecertificeerd</span>
-            </div>
-            <div className="bg-white/10 px-6 py-3 rounded-lg backdrop-blur-sm">
-              <span className="font-semibold text-white">ISO 9001</span>
-            </div>
-            <div className="bg-white/10 px-6 py-3 rounded-lg backdrop-blur-sm">
-              <span className="font-semibold text-white">10+ Jaar Ervaring</span>
-            </div>
-          </div>
-        </div>
+
       </div>
     </Section>
   );

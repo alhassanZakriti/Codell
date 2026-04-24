@@ -2,8 +2,10 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { Menu, X } from 'lucide-react';
 import Button from '@/components/ui/Button';
+import logo from "@/public/cropped-LOGO2-CODELL-1-removebg-preview.png"
 
 const Navbar: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -35,11 +37,15 @@ const Navbar: React.FC = () => {
       <div className="container mx-auto px-4 max-w-7xl">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2">
-            <div className="text-3xl font-bold">
-              <span className="text-primary">Code</span>
-              <span className="text-accent">ll</span>
-            </div>
+          <Link href="/" className="flex items-center">
+            <Image
+              src="/cropped-LOGO2-CODELL-1-removebg-preview.png"
+              alt="Codell"
+              width={140}
+              height={40}
+              className="h-10 w-auto"
+              priority
+            />
           </Link>
 
           {/* Desktop Navigation */}
@@ -75,18 +81,18 @@ const Navbar: React.FC = () => {
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
           <div className="md:hidden mt-6 pb-6 border-t border-gray-200 pt-6">
-            <div className="flex flex-col space-y-4">
+            <div className="flex flex-col space-y-4 items-center">
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="text-primary hover:text-accent transition-colors duration-300 font-medium"
+                  className="text-primary hover:text-accent transition-colors duration-300 font-medium text-center"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
                   {link.label}
                 </Link>
               ))}
-              <Button href="/contact" variant="primary" size="md" className="w-full">
+              <Button href="/contact" variant="primary" size="md" className="w-full max-w-xs">
                 Plan kennismaking
               </Button>
             </div>

@@ -12,6 +12,11 @@ export const metadata: Metadata = {
   description: "Wij begeleiden zorgondernemers in de thuiszorg en jeugdzorg met bedrijfseconomische visie en praktische kwaliteitssystemen.",
   keywords: "thuiszorg, jeugdzorg, kwaliteitsmanagement, HKZ certificering, ISO 9001, zorgconsultancy, Nederland",
   authors: [{ name: "Codell" }],
+  icons: {
+    icon: '/favicon.png',
+    shortcut: '/favicon.png',
+    apple: '/favicon.png',
+  },
   openGraph: {
     type: "website",
     locale: "nl_NL",

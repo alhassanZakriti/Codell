@@ -15,18 +15,14 @@ const AboutSection: React.FC = () => {
           </div>
           
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-primary">
-            Expertise waar u op kunt bouwen
+            Expertise you can build on
           </h2>
           
-          <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-            Onze oprichter is zowel zorgondernemer als bedrijfskundige. Deze unieke combinatie
-            maakt dat wij de uitdagingen van zorgorganisaties van binnenuit begrijpen.
-          </p>
-          
           <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-            Wij vertalen complexe wet- en regelgeving naar heldere, werkbare kwaliteitssystemen
-            die niet alleen voldoen aan certificeringseisen, maar ook bijdragen aan een
-            efficiëntere bedrijfsvoering en duurzame groei.
+            With a background as a healthcare entrepreneur and business economist, we understand
+            the challenges of healthcare organizations from the inside. We translate complex laws
+            and regulations into clear, workable quality systems that not only meet certification
+            requirements but also contribute to more efficient business operations and sustainable growth.
           </p>
 
           <div className="space-y-4">
@@ -82,8 +78,8 @@ const AboutSection: React.FC = () => {
               <div className="text-sm text-gray-600">Certificering Slagingspercentage</div>
             </div>
             <div className="bg-background-light p-6 rounded-xl">
-              <div className="text-3xl font-bold text-accent mb-2">24/7</div>
-              <div className="text-sm text-gray-600">Strategische Ondersteuning</div>
+              <div className="text-2xl font-bold text-accent mb-2">4-8 mo</div>
+              <div className="text-sm text-gray-600">Average lead time to certification</div>
             </div>
           </div>
         </div>

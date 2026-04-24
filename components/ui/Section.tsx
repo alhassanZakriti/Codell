@@ -21,7 +21,7 @@ const Section: React.FC<SectionProps> = ({
   
   return (
     <section id={id} className={`py-20 ${bgStyles[background]} ${className}`}>
-      <div className="container mx-auto px-4 max-w-7xl">
+      <div className="container mx-auto px-6 sm:px-4 max-w-7xl">
         {children}
       </div>
     </section>

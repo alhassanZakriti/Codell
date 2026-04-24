@@ -11,7 +11,7 @@ const HeroSection: React.FC = () => {
         <div className="absolute bottom-20 right-10 w-96 h-96 bg-accent rounded-full blur-3xl"></div>
       </div>
 
-      <div className="container mx-auto px-4 max-w-7xl relative z-10">
+      <div className="container mx-auto px-6 sm:px-4 max-w-7xl relative z-10">
         <div className="max-w-4xl mx-auto text-center text-white">
           {/* Badge */}
           <div className="inline-flex items-center space-x-2 bg-accent/20 backdrop-blur-sm px-4 py-2 rounded-full mb-8 border border-accent/30">
@@ -21,14 +21,14 @@ const HeroSection: React.FC = () => {
 
           {/* Main Heading */}
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight text-balance">
-            Kwaliteitsmanagement met{' '}
-            <span className="text-accent">bedrijfseconomische visie</span>
+            Quality management with a{' '}
+            <span className="text-accent">business economics vision</span>
           </h1>
 
           {/* Subheading */}
           <p className="text-xl md:text-2xl text-gray-200 mb-12 leading-relaxed max-w-3xl mx-auto text-balance">
-            Wij begeleiden zorgondernemers in de thuiszorg en jeugdzorg met praktische kwaliteitssystemen
-            die inspelen op wet- en regelgeving én uw bedrijfsvoering optimaliseren.
+            We guide healthcare entrepreneurs in home care and youth care with practical quality systems
+            to optimize your business operations.
           </p>
 
           {/* CTA Buttons */}
@@ -51,14 +51,6 @@ const HeroSection: React.FC = () => {
               <div className="text-center">
                 <div className="text-3xl md:text-4xl font-bold text-accent mb-1">50+</div>
                 <div className="text-sm text-gray-300">Tevreden Klanten</div>
-              </div>
-              <div className="text-center">
-                <div className="flex items-center justify-center gap-2 mb-1">
-                  <span className="text-3xl md:text-4xl font-bold text-accent">HKZ</span>
-                  <span className="text-3xl md:text-4xl font-bold text-accent">&</span>
-                  <span className="text-3xl md:text-4xl font-bold text-accent">ISO</span>
-                </div>
-                <div className="text-sm text-gray-300">Gecertificeerd</div>
               </div>
             </div>
           </div>
