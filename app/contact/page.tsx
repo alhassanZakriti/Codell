@@ -88,8 +88,8 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h4 className="font-bold text-primary mb-1">Telefoon</h4>
-                    <a href="tel:+31612345678" className="text-gray-600 hover:text-accent transition-colors">
-                      +31 6 1234 5678
+                    <a href="tel:+31851302644" className="text-gray-600 hover:text-accent transition-colors">
+                      085 130 2644
                     </a>
                     <p className="text-xs text-gray-500 mt-1">Ma-Vr: 09:00 - 18:00</p>
                   </div>
@@ -138,6 +138,13 @@ export default function ContactPage() {
                       <p>Weekend: Op afspraak</p>
                     </div>
                   </div>
+                </div>
+              </Card>
+
+              <Card hover={false} className="border-l-4 border-accent bg-accent/5">
+                <div className="text-sm text-gray-600">
+                  <p className="font-semibold text-primary mb-2">Bedrijfsgegevens</p>
+                  <p>KVK: 84435445</p>
                 </div>
               </Card>
             </div>
@@ -207,7 +214,7 @@ export default function ContactPage() {
                           value={formData.phone}
                           onChange={handleChange}
                           className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent transition-all"
-                          placeholder="+31 6 1234 5678"
+                          placeholder="085 130 2644"
                         />
                       </div>
 

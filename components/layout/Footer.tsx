@@ -82,8 +82,8 @@ const Footer: React.FC = () => {
               </li>
               <li className="flex items-start space-x-3">
                 <Phone size={18} className="text-accent mt-1 flex-shrink-0" />
-                <a href="tel:+31612345678" className="text-gray-300 hover:text-accent transition-colors duration-300">
-                  +31 6 1234 5678
+                <a href="tel:+31851302644" className="text-gray-300 hover:text-accent transition-colors duration-300">
+                  085 130 2644
                 </a>
               </li>
               <li className="flex items-start space-x-3">
@@ -93,6 +93,11 @@ const Footer: React.FC = () => {
                 </span>
               </li>
             </ul>
+            <div className="mt-6 pt-6 border-t border-white/10">
+              <p className="text-gray-400 text-sm">
+                KVK: 84435445
+              </p>
+            </div>
           </div>
         </div>
 
